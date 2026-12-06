@@ -715,7 +715,7 @@ cba_ui_notifyLifetime = 4;
 cba_ui_StorePasswords = 1;
 
 // Crows Zeus Additions
-crowsza_pingbox_CBA_Setting_enabled = true;
+force force crowsza_pingbox_CBA_Setting_enabled = true;
 crowsza_pingbox_CBA_Setting_fade_duration = 300;
 crowsza_pingbox_CBA_Setting_fade_enabled = true;
 crowsza_pingbox_CBA_Setting_oldLimit = 600;
